@@ -52,5 +52,14 @@
     "description": "Warm chocolate brownie with a fudgy centre.",
     "image": "/images/brownie.jpg",
     "available": true
+  },
+  {
+    "id": "10cf0165-3f78-4f2c-a71f-c3ec97ab0dbb",
+    "name": "Chicken Dum Biryani",
+    "category": "Biryani",
+    "price": 299,
+    "description": "Fragrant, slow-cooked basmati rice layered with tender, spiced chicken, fresh herbs, and caramelized onions, sealed and steamed to perfection.",
+    "image": "/images/food-placeholder.jpg",
+    "available": true
   }
 ]
